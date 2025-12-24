@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Піцерія в Полтаві</title>
+	<link rel="stylesheet" href="boot/css/bootstrap.min.css">
+	<link rel="stylesheet" href="main.css">
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<script src="boot/js/bootstrap.bundle.min.js" defer></script>
+	<script src="app.js" defer></script>
+</head>
+
+<body>
+	<header class="header">
+		<div class="container text-center">
+			
+			<div class="display-4">Pizza Place</div>
+			<p class="lead">Найсмачніша піца Полтави</p>
+		</div>
+	</header>
+	<div class="container mt-5">
+		<div class="row">
+			<div class="col-md-8">
+				<div class="row">
+					<div class="col-md-6">
+						<div class="card mb-4" data-id="pizza-1">
+							<img src="img/margarita.jpg" class="product-image">
+							<div class="card-body text-center">
+								<h5 class="card-title">Маргарита</h5>
+								<div class="details-wrapper">
+									<div class="items counter-wrapper">
+										<div class="items__control" data-action="minus">-</div>
+										<div class="items__current" data-counter>1</div>
+										<div class="items__control" data-action="plus">+</div>
+									</div>
+									<div class="price">
+										<p class="price__currency" data-single-price=150>
+											<span class="total-price">150</span>
+											<span class="hryvnia">грн</span>
+										</p>
+									</div>
+									<button data-cart type='button' class='btn btn-block btn-outline-warning'>+ у кошик</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<div class="card mb-4" data-id="pizza-2">
+							<img src="img/cheese.jpg" class="product-image">
+							<div class="card-body text-center">
+								<h5 class="card-title">4 сири</h5>
+								<div class="details-wrapper">
+									<div class="items counter-wrapper">
+										<div class="items__control" data-action="minus">-</div>
+										<div class="items__current" data-counter>1</div>
+										<div class="items__control" data-action="plus">+</div>
+									</div>
+									<div class="price">
+										<p class="price__currency" data-single-price=160>
+											<span class="total-price">160</span>
+											<span class="hryvnia">грн</span>
+										</p>
+									</div>
+									<button data-cart type='button' class='btn btn-block btn-outline-warning'>+ у кошик</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<div class="card mb-4" data-id="pizza-3">
+							<img src="img/bbq.jpg" class="product-image">
+							<div class="card-body text-center">
+								<h5 class="card-title">Барбекю</h5>
+								<div class="details-wrapper">
+									<div class="items counter-wrapper">
+										<div class="items__control" data-action="minus">-</div>
+										<div class="items__current" data-counter>1</div>
+										<div class="items__control" data-action="plus">+</div>
+									</div>
+									<div class="price">
+										<p class="price__currency" data-single-price=175>
+											<span class="total-price">175</span>
+											<span class="hryvnia">грн</span>
+										</p>
+									</div>
+									<button data-cart type='button' class='btn btn-block btn-outline-warning'>+ у кошик</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="col-md-6">
+						<div class="card mb-4" data-id="pizza-4">
+							<img src="img/pepperoni.jpg" class="product-image">
+							<div class="card-body text-center">
+								<h5 class="card-title">Пепероні</h5>
+								<div class="details-wrapper">
+									<div class="items counter-wrapper">
+										<div class="items__control" data-action="minus">-</div>
+										<div class="items__current" data-counter>1</div>
+										<div class="items__control" data-action="plus">+</div>
+									</div>
+									<div class="price">
+										<p class="price__currency" data-single-price=165>
+											<span class="total-price">165</span>
+											<span class="hryvnia">грн</span>
+										</p>
+									</div>
+									<button data-cart type='button' class='btn btn-block btn-outline-warning'>+ у кошик</button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="col-md-4">
+				<div class="card mb-4">
+					<div class="card-body">
+						<h5 class="card-title text-center mb-3">Ваше замовлення</h5>
+						<div class="alert alert-light text-center" data-cart-empty>
+							Кошик порожній
+						</div>
+						<div class="cart-wrapper"></div>
+						<div class="cart-total mt-3">
+							<p><span class="h5">Доставка:</span> <span class="delivery-cost free">безкоштовна</span> </p>
+							<p>
+								<strong>До сплати:</strong>
+								<span class="total-price">0</span>
+								<span class="hryvnia">грн</span>
+							</p>
+						</div>
+					</div>
+
+					<div class="card-body border-top">
+						<form>
+							<input type="text" class="form-control mb-2" placeholder="Ваш телефон">
+							<button class="btn btn-primary w-100">
+								Оформити замовлення
+							</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>
